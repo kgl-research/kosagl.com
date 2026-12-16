@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kosa Goucher-Lambert</title>
+<meta name="description" content="Kosa Goucher-Lambert, Associate Professor of Mechanical Engineering at UC Berkeley. Director of the Co-Design Lab. Design theory, methodology, and human-computer design.">
+<style>
+  :root {
+    --bg: #fbfaf8;
+    --text: #1d1d1f;
+    --muted: #63636b;
+    --rule: #e4e2dd;
+    --accent: #003262; /* Berkeley blue */
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141416;
+      --text: #ececee;
+      --muted: #a0a0a8;
+      --rule: #2c2c31;
+      --accent: #fdb515; /* California gold */
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main {
+    max-width: 34rem;
+    margin: 0 auto;
+    padding: 4.5rem 1.5rem 3rem;
+  }
+  header { text-align: center; }
+  .photo {
+    width: 9.5rem;
+    height: 9.5rem;
+    border-radius: 50%;
+    object-fit: cover;
+    background: var(--rule);
+  }
+  h1 {
+    margin: 1.4rem 0 0.25rem;
+    font-size: 2rem;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  .role { margin: 0; color: var(--muted); }
+  .tagline { margin: 0.9rem auto 0; max-width: 28rem; text-wrap: balance; }
+  a { color: var(--accent); text-underline-offset: 0.18em; }
+  a:hover { text-decoration-thickness: 2px; }
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.4rem 1.4rem;
+    margin: 1.6rem 0 0;
+    padding: 0;
+    font-weight: 600;
+  }
+  section {
+    margin-top: 2.5rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--rule);
+  }
+  section p { margin: 0 0 1rem; }
+  section p:last-child { margin-bottom: 0; }
+  address { font-style: normal; color: var(--muted); font-size: 0.94rem; }
+  footer {
+    margin-top: 3rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img class="photo" src="headshot.jpg" alt="Portrait of Kosa Goucher-Lambert" width="152" height="152">
+    <h1>Kosa Goucher-Lambert</h1>
+    <p class="role">
+      <a href="https://me.berkeley.edu/">Associate Professor, Mechanical Engineering</a><br>
+      University of California, Berkeley
+    </p>
+    <p class="tagline">I study how humans and computers design, and direct the <a href="https://codesign.berkeley.edu/">Co-Design Lab</a>.</p>
+    <nav aria-label="Links">
+      <a href="mailto:kosa@berkeley.edu">Email</a>
+      <a href="https://codesign.berkeley.edu/">Lab</a>
+      <a href="https://scholar.google.com/citations?user=yA7xpsIAAAAJ">Scholar</a>
+      <a href="cv.pdf">CV</a>
+    </nav>
+  </header>
+
+  <section aria-label="About">
+    <p>My research focuses on decision-making in engineering design. I combine mathematical analysis, computational modeling, human cognitive studies, and neuroimaging to understand how people and teams design, and to build tools that let people and computers design together.</p>
+    <p>I direct the Cognition and Computation in Design (Co-Design) Lab and am affiliate faculty in the <a href="https://jacobsinstitute.berkeley.edu/">Jacobs Institute for Design Innovation</a> and the <a href="http://bid.berkeley.edu/">Berkeley Institute of Design</a>. I am also Associate Director of Berkeley's <a href="https://design.berkeley.edu/">Master of Design</a> program.</p>
+    <p>I received a B.A. in Physics from Occidental College (2011) and an M.S. (2014) and Ph.D. (2017) in Mechanical Engineering from Carnegie Mellon University. My work has been recognized with the NSF CAREER Award, the Excellence in Design Science Award, and best paper awards from ASME and the Design Society.</p>
+    <p>Interested in joining the lab? See the <a href="https://codesign.berkeley.edu/misc/join/">lab's page for prospective students</a>.</p>
+  </section>
+
+  <section aria-label="Contact">
+    <address>
+      6179 Etcheverry Hall, Berkeley, CA 94720<br>
+      Co-Design Lab: 360 Hearst Memorial Mining Building
+    </address>
+  </section>
+
+  <footer>&copy; <span id="y">2026</span> Kosa Goucher-Lambert</footer>
+</main>
+<script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>
